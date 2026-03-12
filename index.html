@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Smart Expense Tracker</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<h1>Smart Expense Tracker</h1>
+
+<div class="form">
+
+<input type="text" id="desc" placeholder="Expense description">
+
+<input type="number" id="amount" placeholder="Amount">
+
+<select id="category">
+<option>Food</option>
+<option>Travel</option>
+<option>Shopping</option>
+<option>Other</option>
+</select>
+
+<button onclick="addExpense()">Add Expense</button>
+
+</div>
+
+<h2>Total Expense: ₹ <span id="total">0</span></h2>
+
+<ul id="list"></ul>
+
+<canvas id="expenseChart"></canvas>
+
+<script src="script.js"></script>
+
+</body>
+</html>
